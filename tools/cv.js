@@ -1,11 +1,11 @@
 // Builds the CV as a Word file. Usage: node tools/cv.js <output.docx> [fi|en|sv]
-// Finnish text is the source; English and Swedish come from tools/i18n.json ("cv").
+// Finnish text is the source; English and Swedish come from i18n.json ("cv").
 const fs = require('fs');
 const { Document, Packer, Paragraph, TextRun, TabStopType, BorderStyle, ExternalHyperlink } = require('docx');
 
 
 const LANG = process.argv[3] || 'fi';
-const I18N = require('./i18n.json');
+const I18N = require('../i18n.json');
 // CV-specific wording first, then the same text on the web page.
 const DICT = LANG === 'fi' ? null : Object.assign({}, I18N.site[LANG], I18N.cv[LANG]);
 const T = (s) => {
@@ -15,8 +15,8 @@ const T = (s) => {
 };
 const SITE = {
   fi: 'https://samppafin.github.io/RauliRantanenCV/',
-  en: 'https://samppafin.github.io/RauliRantanenCV/en.html',
-  sv: 'https://samppafin.github.io/RauliRantanenCV/sv.html',
+  en: 'https://samppafin.github.io/RauliRantanenCV/?lang=en',
+  sv: 'https://samppafin.github.io/RauliRantanenCV/?lang=sv',
 };
 
 const NAVY = '0B2545', BLUE = '1D5FA8', GREY = '47607A', RED = 'C8321F';

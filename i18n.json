@@ -19,7 +19,11 @@
     "DOC",
     "rauli.rantanen@gmail.com",
     "WhatsApp",
-    "+358 40 488 8992"
+    "+358 40 488 8992",
+    "FI",
+    "EN",
+    "SV",
+    "samppafin.github.io/RauliRantanenCV"
   ],
   "site": {
     "en": {
@@ -139,7 +143,8 @@
       "Soita": "Call",
       "Sähköposti": "Email",
       "rauli.rantanen@gmail.com · Tampere": "rauli.rantanen@gmail.com · Tampere, Finland",
-      "STCW II/4 · Watchkeeping Rating, Deck · myönnetty 2012": "STCW II/4 · issued 2012"
+      "STCW II/4 · Watchkeeping Rating, Deck · myönnetty 2012": "STCW II/4 · issued 2012",
+      "Verkko-CV:": "Online CV:"
     },
     "sv": {
       "Rauli Rantanen – meri-CV": "Rauli Rantanen – sjömans-CV",
@@ -258,19 +263,22 @@
       "Soita": "Ring",
       "Sähköposti": "E-post",
       "rauli.rantanen@gmail.com · Tampere": "rauli.rantanen@gmail.com · Tammerfors",
-      "STCW II/4 · Watchkeeping Rating, Deck · myönnetty 2012": "STCW II/4 · Watchkeeping Rating, Deck · utfärdat 2012"
+      "STCW II/4 · Watchkeeping Rating, Deck · myönnetty 2012": "STCW II/4 · Watchkeeping Rating, Deck · utfärdat 2012",
+      "Verkko-CV:": "Webb-CV:"
     }
   },
   "attrs": {
     "en": {
       "Rauli Rantasen ansioluettelo: pätevyydet, meripalvelu, työkokemus ja ladattavat liitteet.": "Rauli Rantanen's CV: certificates, sea service, work experience and downloadable documents.",
       "Sivun osiot": "Page sections",
-      "Rauli heittää kiinnitysköyttä höyrylaivan kannelta, taustalla viirinauha": "Rauli throwing a mooring rope from the deck of a steamship, with signal flags in the background"
+      "Rauli heittää kiinnitysköyttä höyrylaivan kannelta, taustalla viirinauha": "Rauli throwing a mooring rope from the deck of a steamship, with signal flags in the background",
+      "Kieli": "Language"
     },
     "sv": {
       "Rauli Rantasen ansioluettelo: pätevyydet, meripalvelu, työkokemus ja ladattavat liitteet.": "Rauli Rantanens CV: behörigheter, sjötjänst, arbetserfarenhet och dokument att ladda ner.",
       "Sivun osiot": "Sidans avsnitt",
-      "Rauli heittää kiinnitysköyttä höyrylaivan kannelta, taustalla viirinauha": "Rauli kastar en förtöjningstross från ett ångfartygs däck, med signalflaggor i bakgrunden"
+      "Rauli heittää kiinnitysköyttä höyrylaivan kannelta, taustalla viirinauha": "Rauli kastar en förtöjningstross från ett ångfartygs däck, med signalflaggor i bakgrunden",
+      "Kieli": "Språk"
     }
   },
   "mail": {
